@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie de photos accessible</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="tabfocus()">
+<header>
+  <h1>Galerie de photos accessible</h1>
+  <p>Survolez une image a la souris ou naviguez avec la touche <kbd>Tab</kbd> pour l'afficher en grand.</p>
+</header>
+
+<main>
+  <section aria-labelledby="zone-apercu">
+    <h2 id="zone-apercu">Apercu</h2>
+    <div id="image" role="region" aria-live="polite">
+      Survolez une image ou selectionnez-la au clavier pour afficher sa description.
+    </div>
+  </section>
+
+  <section aria-labelledby="zone-vignettes">
+    <h2 id="zone-vignettes">Collection (6 photos)</h2>
+    <div class="gallery">
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1015/600/400"
+          alt="Vallee fluviale entouree de montagnes sous un ciel dégagé"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Vallee alpine</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1018/600/400"
+          alt="Chaine de montagnes brumeuses au coucher du soleil"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Cretes brumeuses</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1025/600/400"
+          alt="Chien carlin enveloppe dans une couverture coloree"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Carlin au chaud</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1035/600/400"
+          alt="Cascade rocheuse entouree de mousse verte en foret"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Cascade forestiere</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1043/600/400"
+          alt="Canyon rocheux avec une riviere sinueuse vue d'en haut"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Canyon et riviere</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          class="preview"
+          src="https://picsum.photos/id/1050/600/400"
+          alt="Falaises cotieres frappees par l'ocean par temps couvert"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()">
+        <figcaption>Cote atlantique</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>
